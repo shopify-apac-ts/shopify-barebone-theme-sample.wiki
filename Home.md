@@ -91,5 +91,9 @@
 - See [TIPS](../#tips), too
 
 
-https://github.com/user-attachments/assets/7b5f8c67-ead2-47ff-83d9-fd132f1f96f7
-
+## Customer-specific product filtering with metafields (member-only storefront)
+[Demo](https://github.com/user-attachments/assets/7b5f8c67-ead2-47ff-83d9-fd132f1f96f7)
+- [Dev. doc](https://shopify.dev/docs/api/liquid/objects/metafield)
+- [Get the code](../blob/main/sections/customer_filtered_collection.liquid)
+- [Get the code](../blob/main/sections/customer_filtered_search.liquid)
+- *A customer metafield (`custom.access_code`) is matched against a product list metafield (`custom.access_codes`). Only products containing the customer's code are displayed on collection and search pages, enabling a member-only storefront experience using pure Liquid — no app required.*
