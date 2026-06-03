@@ -90,6 +90,7 @@
 - [Get the code](../blob/main/sections/product.liquid)
 - See [TIPS](../#tips), too
 
+# Other effective use cases
 
 ## Customer-specific product filtering with metafields (member-only storefront)
 [Demo](https://github.com/user-attachments/assets/7b5f8c67-ead2-47ff-83d9-fd132f1f96f7)
@@ -98,9 +99,12 @@
 - [Get the code](../blob/main/sections/customer_filtered_search.liquid)
 - *A customer metafield (`custom.access_code`) is matched against a product list metafield (`custom.access_codes`). Only products containing the customer's code are displayed on collection and search pages, enabling a member-only storefront experience using pure Liquid — no app required.*
 
-
-
-
-https://github.com/user-attachments/assets/9769c7a7-61da-4b37-833c-3078ea01f602
-
+## Breadcrumb menu with collections, product categories, and metafields
+[Demo](https://github.com/user-attachments/assets/d0950720-6bdf-42c1-b5e2-683ed9552cf5)
+- [Dev. doc](https://shopify.dev/docs/themes/navigation-search/navigation)
+- [Dev. doc](https://shopify.dev/docs/api/liquid/objects/linklist)
+- [Read the docs](../blob/main/docs/breadcrumbs.md)
+- [Get the code](../blob/main/sections/breadcrumbs.liquid)
+- [Get the code](../blob/main/snippets/breadcrumbs.liquid)
+- [Get the code](../blob/main/docs/setup-breadcrumb-taxonomy.js)
 
