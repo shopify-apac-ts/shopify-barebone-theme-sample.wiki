@@ -103,8 +103,11 @@
 [Demo](https://github.com/user-attachments/assets/d0950720-6bdf-42c1-b5e2-683ed9552cf5)
 - [Dev. doc](https://shopify.dev/docs/themes/navigation-search/navigation)
 - [Dev. doc](https://shopify.dev/docs/api/liquid/objects/linklist)
-- [Read the docs](../blob/main/docs/breadcrumbs.md)
+- [Dev. doc](https://shopify.dev/docs/api/liquid/objects/taxonomy_category)
+- [Dev. doc](https://shopify.dev/docs/apps/build/metafields)
+- [Dev. doc](https://shopify.dev/docs/api/admin-graphql/latest/mutations/collectionCreate)
 - [Get the code](../blob/main/sections/breadcrumbs.liquid)
 - [Get the code](../blob/main/snippets/breadcrumbs.liquid)
 - [Get the code](../blob/main/docs/setup-breadcrumb-taxonomy.js)
+- *A single Liquid breadcrumb section renders hierarchy-aware navigation across storefront pages. Product trails resolve from Shopify product categories, `custom.breadcrumb_collections` metafields, or a fallback navigation menu, with JSON-LD `BreadcrumbList` structured data included without requiring an app.*
 
